@@ -11,4 +11,4 @@
 
 ### Layout uitgewerkt
 
-[Hier](https://zoepje.github.io/layout-in-css/src/basic/basic-layout-1.html) kun je de layout zien.
+[Hier](https://zoepje.github.io/layout-in-css/src/basic/basic-layout-2.html) kun je de layout zien.
