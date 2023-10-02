@@ -9,3 +9,6 @@
 <img width="500" src="https://github.com/zoepje/layout-in-css/assets/144004461/0659734c-81ac-468e-aaf3-334e489244a3">
 <img width="500" src="https://github.com/zoepje/layout-in-css/assets/144004461/a8815deb-5f49-4d1e-b241-0d54d4843161">
 
+### Layout uitgewerkt
+
+[Hier](https://zoepje.github.io/layout-in-css/src/basic/basic-layout-1.html) kun je de layout zien.
