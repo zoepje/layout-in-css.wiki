@@ -1,8 +1,9 @@
 ## Breakdown schets
-<img width="500" src="https://github.com/zoepje/layout-in-css/assets/144004461/b55938fc-82d9-47a0-ab60-eb8f5e529f3c">
+<img width="500" src="https://github.com/zoepje/layout-in-css/assets/144004461/26c6164a-dd6d-4d46-8575-9c2dd44eb15c">
 <img width="300" src="https://github.com/zoepje/layout-in-css/assets/144004461/a1b9e2eb-b594-445c-b19c-0e775bea24be">
 
 ## Layout uitgewerkt
+
 Ik heb met grid-area de html elementen een naam gegeven: 
 * header = h 
 * nav = n 
