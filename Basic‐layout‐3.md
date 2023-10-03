@@ -1,12 +1,15 @@
 ## Breakdown schets
-<img width="400" src="https://github.com/zoepje/layout-in-css/assets/144004461/336a53c9-1dbc-492e-a9fc-f73efff52df9">
-<img width="500" src="https://github.com/zoepje/layout-in-css/assets/144004461/a1b9e2eb-b594-445c-b19c-0e775bea24be">
+<img width="500" src="https://github.com/zoepje/layout-in-css/assets/144004461/d08bd9ef-25d2-4ced-b73f-c6063a48b8a9">
+<img width="300" src="https://github.com/zoepje/layout-in-css/assets/144004461/a1b9e2eb-b594-445c-b19c-0e775bea24be">
+
+## Layout uitgewerkt
+Ik heb met grid-area de html elementen een naam gegeven: 
+* header = h 
+* nav = n 
+* main = m
+* footer = f
+
+Ik heb met grid-template-columns en grid-template-rows het aantal columns en rows aangegeven en hoe breed/hoog ze moeten zijn. Ik heb met grid-template-areas aangegeven waar welke area moet staan.
 
 
-***
-### CSS
-
-
-<img width="500" src="https://github.com/zoepje/layout-in-css/assets/144004461/0659734c-81ac-468e-aaf3-334e489244a3">
-<img width="500" src="https://github.com/zoepje/layout-in-css/assets/144004461/513af6af-6b58-4e55-90d7-d6f07b01e894">
-
+[Hier](https://zoepje.github.io/layout-in-css/src/basic/basic-layout-3.html) kun je de layout zien.
